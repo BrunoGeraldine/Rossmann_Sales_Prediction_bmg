@@ -14,11 +14,11 @@ The main objective of this project is to answer the following question:
 
 **"How much will each store sell over the next six weeks?"**
 
-![Business Assumptions](https://user-images.githubusercontent.com/87772120/141834545-f9186e6f-b2e6-4cd8-ae45-60df39a57d8e.png)
+<p align="left">   <img width="90" height="30" src="https://user-images.githubusercontent.com/87772120/141834545-f9186e6f-b2e6-4cd8-ae45-60df39a57d8e.png"> </p>
 
-![Solution Strategy](https://user-images.githubusercontent.com/87772120/148815386-40bfef66-6fda-44f5-99fb-2c3675176acf.png)
+<p align="left">   <img width="90" height="30" src="https://user-images.githubusercontent.com/87772120/148815386-40bfef66-6fda-44f5-99fb-2c3675176acf.png"> </p>
 
-![Project Methodology](https://user-images.githubusercontent.com/87772120/148815830-d8ed34a3-0272-4d1f-b4dc-6eb11848deaf.png)
+<p align="left">   <img width="90" height="30" src="https://user-images.githubusercontent.com/87772120/148815830-d8ed34a3-0272-4d1f-b4dc-6eb11848deaf.png"> </p>
 
 # Business Assumptions
 
